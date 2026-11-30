@@ -1,4 +1,4 @@
-## Hi, I'm Neelam 👋
+## Hi, I'm Neelum 👋
 
 **Agentic AI Engineer** from Karachi, Pakistan. I build AI agents that do real work: customer support agents, RAG chatbots and content generators, plus the full-stack apps around them.
 
@@ -23,7 +23,7 @@ An AI support employee that answers customers on Gmail, WhatsApp, a web form and
 
 Turns a product photo and a short brief into ready-to-post social ads for feed, story and square, using each brand's own colours and fonts. Every ad is checked for text contrast and layout before it is saved.
 
-`Python` `Playwright` `Tailwind CSS` 
+`Python` `Playwright` `Tailwind CSS`
 
 **Personal AI Employee**: [Personal-AI-Employee-Hackathon-0](https://github.com/NeelamGhazal/Personal-AI-Employee-Hackathon-0-Building-Autonomous-FTEs)
 
@@ -31,9 +31,9 @@ An autonomous "digital employee" that watches for tasks and acts on them.
 
 `Python` `AI agents`
 
-**AI Textbook with RAG Chatbot**: [Physical-ai-humanoid-robotics-textbook](https://github.com/NeelamGhazal/Physical-ai-humanoid-robotics-textbook)
+**AI Textbook with RAG Chatbot**: [AI-RoboBook](https://github.com/NeelamGhazal/AI-RoboBook)
 
-An online textbook with a built-in chatbot that answers questions from the book's content.
+An online textbook on Physical AI and humanoid robotics, with a built-in chatbot that answers questions from the book's content.
 
 `RAG` `Chatbot`
 
