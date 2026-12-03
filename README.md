@@ -15,9 +15,9 @@ I care about the boring parts that make an agent safe to ship: guardrails, human
 
 **Customer Success Digital FTE** (private repo, demo on request)
 
-An AI support employee that answers customers on Gmail, WhatsApp, a web form and browser voice. It routes refunds, angry customers and "talk to a person" requests to the right team, never invents prices, and logs every ticket in a PostgreSQL CRM.
+An AI support employee that answers customers on Gmail, WhatsApp, a web form and real-time voice. It routes refunds, angry customers and "talk to a person" requests to the right team, never invents prices, and logs every ticket in a PostgreSQL CRM.
 
-`Python` `FastAPI` `Kafka` `OpenAI Agents SDK` `PostgreSQL` `Groq` · 1,300+ automated tests
+`Python` `FastAPI` `Kafka` `OpenAI Agents SDK` `PostgreSQL` `Groq` · 1,700+ automated tests
 
 **AI Product Ad Generator** (private repo)
 
